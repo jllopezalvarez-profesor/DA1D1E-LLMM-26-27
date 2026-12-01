@@ -1,0 +1,73 @@
+/* equivaldría a a:link */
+a {
+    color: brown
+}
+
+a:active {
+    color: rgb(255, 0, 0)
+}
+
+a:visited {
+    color: green;
+}
+
+a:hover {
+    color: white;
+    background-color: black;
+}
+
+a:focus {
+    text-transform: uppercase;
+}
+
+ul li:first-child {
+    color: red
+}
+
+ul li:last-child {
+    color: red
+}
+
+/* Esto es lo mismo que :first-child es 1enesimo elemento */
+ul li:nth-child(1) {
+    color: blue;
+}
+
+/* tercer elemento */
+ul li:nth-child(3) {
+    color: greenyellow;
+}
+
+/* Elementos cada 3 */
+ul li:nth-child(3n) {
+    border: 1px solid red;
+}
+
+/*****/
+/* Pseudoelementos */
+p::first-letter {
+    font-size: 150%;
+    color: red;
+    font-style: italic;
+}
+
+p::first-line {
+    text-decoration: underline;
+}
+
+::selection {
+    background-color: gray;
+}
+
+::target-text {
+    border: 1px solid greenyellow;
+}
+
+#quinto {
+    background-color: aqua;
+
+}
+
+#quinto::before {
+    content: '😊';
+}

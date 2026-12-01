@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía rápida de Java: Colecciones, Concurrencia y streams</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>Notas de Java para Desarrollo Backend</h1>
+    <p class="subtitle">Conceptos clave sobre colecciones, hilos y procesamiento de flujos</p>
+    <nav aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="#colecciones">Colecciones</a></li>
+        <li><a href="#concurrencia">Concurrencia</a></li>
+        <li><a href="#stream">Stream API</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="colecciones" class="card">
+      <h2>1. Colecciones y complejidad</h2>
+      <p>Elegir la implementación adecuada evita cuellos de botella en operaciones frecuentes de búsqueda, inserción o
+        recorrido.</p>
+      <ul class="concept-list">
+        <li><strong>ArrayList:</strong> Acceso por índice en tiempo constante y recorrido rápido en memoria contigua.
+        </li>
+        <li><strong>LinkedList:</strong> Inserciones y eliminaciones ágiles en los extremos, pero acceso secuencial más
+          lento.</li>
+        <li><strong>HashMap:</strong> Asociación clave-valor con búsqueda promedio en tiempo constante basada en
+          <code>hashCode()</code> y <code>equals()</code>.
+        </li>
+        <li><strong>TreeSet:</strong> Conjunto ordenado que mantiene los elementos según su orden natural o un
+          <code>Comparator</code>.
+        </li>
+      </ul>
+    </section>
+
+    <section id="concurrencia" class="card">
+      <h2>2. Concurrencia y sincronización</h2>
+      <p>Cuando varios hilos acceden a estado mutable compartido, la coordinación correcta previene condiciones de
+        carrera e interbloqueos.</p>
+      <div class="callout">
+        <strong>Regla práctica:</strong> Minimiza el alcance de los bloques sincronizados y prefiere estructuras
+        concurrentes o inmutabilidad siempre que sea posible.
+      </div>
+      <ol class="steps-list">
+        <li>Define con claridad qué datos son compartidos y mutables entre hilos.</li>
+        <li>Protege las secciones críticas mediante monitores,locks explícitos o colecciones concurrentes.</li>
+        <li>Comprueba el estado de los hilos y el manejo de interrupciones en pruebas de carga.</li>
+      </ol>
+    </section>
+
+    <section id="stream" class="card">
+      <h2>3. Stream API y expresiones lambda</h2>
+      <p>Los streams permiten describir tuberías declarativas de transformación y filtrado sobre secuencias de datos.
+      </p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Operación</th>
+            <th>Tipo</th>
+            <th>Propósito principal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>filter</code></td>
+            <td>Intermedia</td>
+            <td>Selecciona elementos que cumplen un predicado.</td>
+          </tr>
+          <tr>
+            <td><code>map</code></td>
+            <td>Intermedia</td>
+            <td>Transforma cada elemento en otro valor o tipo.</td>
+          </tr>
+          <tr>
+            <td><code>collect</code></td>
+            <td>Terminal</td>
+            <td>Acumula el resultado en una colección u otra estructura.</td>
+          </tr>
+          <tr>
+            <td><code>reduce</code></td>
+            <td>Terminal</td>
+            <td>Combina los elementos en un único valor acumulado.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Material de práctica CSS — Pseudoclases y pseudoelementos.</p>
+  </footer>
+</body>
+
+</html>

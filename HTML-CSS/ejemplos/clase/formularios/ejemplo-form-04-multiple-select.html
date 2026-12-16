@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de selección múltiple con select multilínea y checkboxes</title>
+</head>
+
+<body>
+    <h1>Ejemplos de selección múltiple con select multilínea y checkboxes</h1>
+    <form method="post" action="https://iesclaradelrey.es/utils/procesa.php">
+        <p>Aquí vemos dos formas de seleccionar varios valores para una misma pregunta.</p>
+
+        <fieldset>
+            <legend>Elige los colores que te gustan</legend>
+            <ul>
+                <li><label><input type="checkbox" name="colores[]" value="red">Rojo</label></li>
+                <li><label><input type="checkbox" name="colores[]" value="green">Verde</label></li>
+                <li><label><input type="checkbox" name="colores[]" value="blue">Azul</label></li>
+                <li><label><input type="checkbox" name="colores[]" value="yellow">Amarillo</label></li>
+            </ul>
+        </fieldset>
+        <p>
+            <label for="coloresSelect">Elige los colores que te gustan otra vez</label>
+        </p>
+        <p>
+            <select name="coloresSelect[]" id="coloresSelect" size="6" multiple>
+                <option value="red">Rojo</option>
+                <option value="green">Verde</option>
+                <option value="blue">Azul</option>
+                <option value="yellow">Amarillo</option>
+            </select>
+        </p>
+
+        <p>
+            <button type="submit">Enviar el formulario</button>
+        </p>
+    </form>
+
+
+
+
+    <!-- https://iesclaradelrey.es/utils/procesa.php -->
+</body>
+
+</html>

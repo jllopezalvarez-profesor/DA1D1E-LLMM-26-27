@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de registro</title>
+</head>
+
+<body>
+    <h1>Formulario de registro</h1>
+    <form method="post" action="https://iesclaradelrey.es/utils/procesa.php">
+        <p><label>Nombre:<input type="text" name="nombre"></label></p>
+        <p><label>Apellidos: <input type="text" name="apellidos"></label></p>
+        <p><label>Tipo de usuario:
+                <select name="tipo">
+                    <option value="A">Alumnado</option>
+                    <option value="P">Profesorado</option>
+                </select></label>
+        </p>
+        <fieldset>
+            <legend>Tipo de usuario (con radio):</legend>
+            <label><input type="radio" name="tipoConRadio" value="A">Alumnado</label>
+            <label><input type="radio" name="tipoConRadio" value="P">Profesorado</label>
+        </fieldset>
+        <p>
+            <label>Correo electrónico: <input type="text" name="email"></label>
+        </p>
+        <p>
+            <label>
+                <input type="checkbox" name="deseoInformacion">Deseo recibir información sobre novedades y ofertas
+            </label>
+        </p>
+        <p>
+            <label>
+                <input type="checkbox" name="aceptoCondiciones">Declaro haber leído y aceptar las condiciones generales
+                del programa y la normativa sobre protección de datos
+            </label>
+        </p>
+
+        <p>
+            <button type="submit" value="A" name="boton">Enviar datos de forma A</button>
+            <button type="submit" value="B" name="boton">Enviar datos de forma B</button>
+
+        </p>
+    </form>
+
+</body>
+
+</html>

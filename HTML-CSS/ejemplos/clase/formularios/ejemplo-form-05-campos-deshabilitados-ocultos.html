@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplos de campos de formulario deshabilitados y readonly</title>
+</head>
+
+<body>
+    <h1>Ejemplos de campos de formulario deshabilitados y readonly</h1>
+    <form method="post" action="https://iesclaradelrey.es/utils/procesa.php">
+        <input type="hidden" name="campoOculto" value="Valor del campo oculto">
+        <p>
+            <label for="txtNormal">Campo de texto normal:</label>
+            <input type="text" name="txtNormal" id="txtNormal">
+        </p>
+        <p>
+            <label for="txtDisabled">Campo de texto deshabilitado:</label>
+            <input type="text" name="txtDisabled" id="txtDisabled" value="Valor de campo disabled" disabled>
+        </p>
+        <p>
+            <label for="txtReadonly">Campo de texto read-only:</label>
+            <input type="text" name="txtReadonly" id="txtReadonly" value="Valor de campo de solo lectura" readonly>
+        </p>
+        <p>
+            <button type="submit">Enviar el formulario</button>
+        </p>
+    </form>
+
+
+
+
+</body>
+
+</html>

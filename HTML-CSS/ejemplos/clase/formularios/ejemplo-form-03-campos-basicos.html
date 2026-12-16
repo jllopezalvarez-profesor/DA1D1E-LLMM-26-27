@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplos de campos de formulario básicos</title>
+</head>
+
+<body>
+    <h1>Ejemplos de campos de formulario básicos</h1>
+    <form method="post" action="https://iesclaradelrey.es/utils/procesa.php">
+        <p>
+            <label for="campoTexto">Campo de texto de una línea:</label>
+            <input type="text" name="texto" id="campoTexto">
+        </p>
+        <p>
+            <label for="campoTextoPrecargado">Campo de texto de una línea (precargado):</label>
+            <input type="text" name="textoPrecargado" id="campoTextoPrecargado" value="Este texto ya viene de origen">
+        </p>
+        <p>
+            <label for="campoTextoLargo">Texto largo:</label>
+            <textarea name="textoLargo" id="campoTextoLargo"></textarea>
+        </p>
+        <p>
+            <label for="campoTextoLargoPrecargado">Texto largo (precargado):</label>
+            <textarea name="textoLargoPrecargado"
+                id="campoTextoLargoPrecargado">En los TextArea el texto inicial tiene que ir entre apertura y cierre de elemento</textarea>
+        </p>
+        <p>
+            <label><input type="checkbox" name="checkBoxValorPorDefecto">Checkbox con valor por defecto </label>
+        </p>
+
+        <p>
+            <label><input type="checkbox" name="checkBoxValorDefinido" value="SELECCIONADO">Checkbox con valor definido
+            </label>
+        </p>
+
+
+
+
+        <fieldset>
+            <legend>Elige los colores que te gustan</legend>
+            <ul>
+                <li><label><input type="checkbox" name="colores[]" value="red">Rojo</label></li>
+                <li><label><input type="checkbox" name="colores[]" value="green">Verde</label></li>
+                <li><label><input type="checkbox" name="colores[]" value="blue">Azul</label></li>
+                <li><label><input type="checkbox" name="colores[]" value="yellow">Amarillo</label></li>
+
+            </ul>
+        </fieldset>
+
+
+        <p>
+            <label>
+                <input type="radio" name="radioUnico"> Esto no tiene sentido. No se usa nunca un radio único.
+            </label>
+        </p>
+
+
+        <fieldset>
+            <legend>Dime tu comida preferida (solo puedes elegir una)</legend>
+            <ul>
+                <li><label><input type="radio" name="comidaPreferida" value="">Ninguna</label></li>
+                <li><label><input type="radio" name="comidaPreferida" value="L">Lentejas</label></li>
+                <li><label><input type="radio" name="comidaPreferida" value="H">Hamburguesa</label></li>
+                <li><label><input type="radio" name="comidaPreferida" value="P">Pizza</label></li>
+                <li><label><input type="radio" name="comidaPreferida" value="A">Arroz con leche</label></li>
+            </ul>
+        </fieldset>
+
+
+        <p>
+            <label for="campoSelectSimple">Selector de una sola opción con desplegable (select):</label>
+            <select name="selectSimple" id="campoSelectSimple">
+                <option value="">Opción con valor vacío</option>
+                <option value="1">Opción 1</option>
+                <option value="A">Opción A</option>
+                <option value="ROJO">ROJO</option>
+            </select>
+
+        </p>
+
+
+
+        <p>
+            <button type="submit">Enviar el formulario (recomendado)</button>
+            <input type="submit" value="Enviar el formulario (no recomendado)">
+        </p>
+
+        <p>
+            <button type="reset">Resetear el formulario (no recomendado)</button>
+            <input type="reset" value="Resetear el formulario (no recomendado)">
+        </p>
+    </form>
+
+
+
+
+    <!-- https://iesclaradelrey.es/utils/procesa.php -->
+</body>
+
+</html>
